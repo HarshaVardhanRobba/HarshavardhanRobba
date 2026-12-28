@@ -36,6 +36,12 @@ I build LLM features: RAG, agents, and real-time voice and I'm picky about relia
 
 <p align="center">
   <a href="https://gitscore.live/HarshaVardhanRobba">
+    <img src="https://img.shields.io/badge/GitHub_Ranking-TOP_3%25-gold?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://gitscore.live/HarshaVardhanRobba">
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
