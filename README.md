@@ -2,82 +2,69 @@
   <img src="./assets/profile-header.svg" width="100%" />
 </p>
 
-# 💫 About Me:
+# About me
 
-I build AI systems designed to be **reliable, traceable and measurable** — not just impressive in a demo.
+I build AI systems with a focus on reliability. My work includes multi-agent research, graph and vector retrieval, LLM infrastructure, model evaluation, fine-tuning and real-time voice applications.
 
-My work spans **Multi-Agent Systems, Graph RAG, LLM Infrastructure, Model Evaluation, Knowledge Distillation and Real-Time AI Applications**.
+My software engineering background shapes how I build these systems. I use checkpoints to preserve work, tests to catch regressions, and logs and metrics to investigate failures. I track model costs and execution limits so I can understand what happened during a run.
 
-I bring a software engineering background to applied AI, focusing on durable execution, failure recovery, automated testing, observability and cost-aware model orchestration.
-
-- Multi-agent orchestration and autonomous research systems
-- Graph-based and vector-based retrieval architectures
-- Self-healing LLM infrastructure and provider failover
-- LLM-as-Judge, evaluation pipelines and bias analysis
-- Supervised fine-tuning and knowledge distillation
-- Real-time voice agents and full-stack AI applications
-
-## 🌐 Socials:
+## Socials
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshavarthanrobba/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-harshavardhanrobba.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:robbaharsha834@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/h.a.r.s.h.a__7)
 
----
+# AI systems engineering
 
-# 🧠 AI Systems Engineering
+## Flagship project: Multi-Agent Research Assistant
 
-## Flagship Project — Multi-Agent Research Assistant
+The research assistant turns a question into a cited report and records each step of the run.
 
-**From a question to a source-grounded research report, with a trace of the entire run.**
+I built a LangGraph workflow around four agent roles: Planner, Researchers, Supervisor and Writer.
 
-A LangGraph workflow coordinates four core agent roles: Planner, Researchers, Supervisor and Writer.
+The Planner breaks the question into smaller tasks. Researchers work in parallel, verify quotations against fetched pages and record their findings. The Supervisor reviews their work before the Writer prepares the report.
 
-Researchers investigate sub-questions concurrently, verify quotations against fetched pages and record findings before the Writer generates a cited report.
-
-Redis checkpoints preserve execution state, while search, token, time and cost budgets constrain execution.
+Redis checkpoints preserve execution state. The workflow enforces limits on searches, tokens, time and cost.
 
 [![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance)
 [![Architecture](https://img.shields.io/badge/Architecture-2563EB?style=for-the-badge)](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ARCHITECTURE.md)
 [![Results](https://img.shields.io/badge/Benchmark_Results-15803D?style=for-the-badge)](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/RESULTS.md)
 
-### Performance Benchmarks
+### Performance benchmarks
 
-| Median Latency | Execution Speed | Median Cost | Unknown Finding IDs |
+| Median latency | Speed vs. sequential | Median cost | Unknown finding IDs |
 | :---: | :---: | :---: | :---: |
 | **67.8 seconds** | **2.5× faster** | **$0.012** | **0 remaining** |
 
-> Benchmarked on 8 parallel research runs against 5 sequential runs before gateway integration. Citation validity is an automated check, not a measurement of overall answer quality.
+These figures come from 8 parallel runs and 5 sequential runs before gateway integration. The citation check tests whether finding IDs are valid; it does not measure whether the entire answer is correct. [Benchmark methodology and results](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/RESULTS.md).
 
----
-
-# 🏗️ Connected AI Engineering Ecosystem
+# Connected AI engineering ecosystem
 
 <p align="center">
   <a href="https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ECOSYSTEM.md">
-    <img src="./assets/ai-systems-architecture.svg" width="100%" alt="Connected AI Systems Architecture" />
+    <img src="./assets/ai-systems-architecture.svg" width="100%" alt="Connected AI systems architecture" />
   </a>
 </p>
 
-The Research Assistant and Graph RAG use the gateway for model calls. Graph RAG provides an optional second evidence source, Writer Distillation consumes frozen finding registries, and LLM-as-Judge evaluates exported outputs.
+The research assistant and Graph RAG route model calls through the same gateway. The assistant can also request evidence from Graph RAG. Offline, I use frozen finding registries for writer distillation and exported outputs for LLM-as-judge experiments.
 
-Integrating the distilled student as the live Writer is planned.
+I plan to replace the live Writer with the distilled model.
 
-## 🔬 Core AI Projects
+## Core AI projects
 
-### 01. Self-Healing LLM Gateway
+### 01. Self-healing LLM gateway
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/HarshaVardhanRobba/Self-healing-LLM-gateway)
 
-Resilient LLM infrastructure with OpenAI-compatible routing, provider failover, circuit breakers, recovery probes, deferred execution and cost attribution.
+I built an OpenAI-compatible gateway that routes requests across model providers. It uses circuit breakers and recovery probes to handle outages, queues deferred work and records costs by run.
 
 - Multi-provider model routing
 - Automatic failure detection and recovery
 - Per-run token and cost tracking
 - Metrics and observability
 
-**Engineering evidence:** 100% availability during a controlled 3-minute provider outage in a 10-minute test at 0.4 requests per second, compared with 0% on the single-provider baseline.
+During a 10-minute test at 0.4 requests per second, the gateway maintained 100% availability through a controlled 3-minute provider outage. The single-provider baseline reached 0% availability during that outage.
 
 `LiteLLM` `FastAPI` `Redis` `Prometheus` `Grafana`
 
@@ -85,7 +72,7 @@ Resilient LLM infrastructure with OpenAI-compatible routing, provider failover, 
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/HarshaVardhanRobba/Graph-Rag)
 
-Research-paper question answering using knowledge graphs, vector retrieval and source-grounded generation.
+I built Graph RAG to answer questions about research papers using a knowledge graph and vector search. Answers reference the source text.
 
 - Entity and relationship extraction
 - Graph and vector search
@@ -93,15 +80,15 @@ Research-paper question answering using knowledge graphs, vector retrieval and s
 - Idempotent document ingestion
 - Queue-based failure recovery
 
-**Engineering evidence:** Five deferred extraction jobs recovered after a simulated provider outage. Re-ingesting the same input produced no duplicate nodes.
+Five deferred extraction jobs recovered after a simulated provider outage. Re-ingesting the same input produced no duplicate nodes.
 
 `Neo4j` `pgvector` `PostgreSQL` `FastAPI`
 
-### 03. LLM-as-Judge
+### 03. LLM-as-judge
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/HarshaVardhanRobba/LLM-as-judge)
 
-Structured evaluation infrastructure for assessing model-generated answers and research reports.
+I use a separate evaluation pipeline to score model-generated answers and research reports against a defined rubric.
 
 - Rubric-based model evaluation
 - Structured judging outputs
@@ -109,15 +96,15 @@ Structured evaluation infrastructure for assessing model-generated answers and r
 - Judge calibration
 - Position bias analysis
 
-**Engineering focus:** Evaluating the evaluator rather than relying on unvalidated model-generated scores.
+I also test the judge itself. Calibration and position bias experiments help me check how much confidence to place in its scores.
 
 `Python` `Pydantic` `LLM Evals` `PostgreSQL`
 
-### 04. Model Distillation
+### 04. Model distillation
 
 [![Repository](https://img.shields.io/badge/Repository-181717?style=flat-square&logo=github)](https://github.com/HarshaVardhanRobba/Model-distillation)
 
-Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimize research report generation.
+I trained a Qwen3-1.7B student using a Qwen3-8B teacher for research report generation. The training pipeline uses supervised fine-tuning followed by on-policy knowledge distillation.
 
 - Sequence-level supervised fine-tuning
 - On-policy knowledge distillation
@@ -125,46 +112,40 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 - Structured report validation
 - Model quality analysis
 
-**Engineering evidence:** Renderable reports improved from 39% (19/49) to 98% (48/49) on the same held-out test set after on-policy distillation.
+Before on-policy distillation, 19 of 49 reports (39%) were renderable. After training, 48 of 49 reports (98%) passed the same check on the held-out test set.
 
 `PyTorch` `TRL` `Hugging Face` `vLLM` `Qwen`
 
-[Connected Systems Documentation](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ECOSYSTEM.md) · [Distillation Methodology & Results](https://github.com/HarshaVardhanRobba/Model-distillation/blob/main/docs/RESULTS.md)
+[Connected systems documentation](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ECOSYSTEM.md) · [Distillation methodology and results](https://github.com/HarshaVardhanRobba/Model-distillation/blob/main/docs/RESULTS.md)
 
----
+# Engineering evidence
 
-# 📈 Engineering Evidence
-
-| Engineering Challenge | Implementation & Results |
+| Engineering challenge | Implementation and results |
 | :--- | :--- |
-| **Provider downtime** | Forced-outage research run completed in 48 seconds, with 28 of 29 calls handled by the backup provider. |
-| **Unreliable citations** | Unknown finding IDs removed through deterministic validation; 8/8 parallel runs passed defined automated checks. |
+| **Provider downtime** | A research run finished in 48 seconds during a forced outage. The backup provider handled 28 of 29 calls. |
+| **Unreliable citations** | Code removes unknown finding IDs. All 8 parallel runs passed the defined automated checks. |
 | **Execution failures** | Atomic Redis checkpoints, worker recovery and hard execution budgets. |
 | **Duplicate knowledge** | Idempotent graph ingestion and queue-based recovery. |
 | **Model evaluation** | Rubric-based judging, calibration and position bias analysis. |
 | **Small-model quality** | Controlled held-out evaluation, format validation and bootstrap intervals. |
 
-> These results represent documented project experiments, not production SLAs. The distilled Writer is not yet integrated into the live Research Assistant. Judge scores should be interpreted with the documented label-quality limitations.
+These results come from project experiments. They do not establish production SLAs. The distilled Writer is not live yet, and the [distillation results](https://github.com/HarshaVardhanRobba/Model-distillation/blob/main/docs/RESULTS.md) describe the limitations of the judge labels.
 
----
-
-# 🚀 Applied AI & Product Engineering
+# Applied AI and product engineering
 
 | Project | Description |
 | :--- | :--- |
-| [**Webbase**](https://github.com/HarshaVardhanRobba/Web-base) | Multi-tenant visual workflow builder that executes node graphs against a real cloud browser using durable background tasks. |
-| [**Elara**](https://github.com/HarshaVardhanRobba/elaravoiceai) | Real-time AI video conversations with configurable agents, recordings, transcripts and asynchronous summaries. |
-| [**Websito**](https://github.com/HarshaVardhanRobba/WEBSITO) | AI-powered website generation with sandboxed code execution and background orchestration. |
-| [**Voice Agent**](https://github.com/HarshaVardhanRobba/Voice-Agent) | Real-time conversational pharmacy assistant using Twilio and Deepgram. |
-| [**Resume Intelligence Agent**](https://github.com/HarshaVardhanRobba/Resume_Intelligent_agent) | Intelligent resume optimization based on job descriptions and reviewer perspectives. |
+| [**Webbase**](https://github.com/HarshaVardhanRobba/Web-base) | A multi-tenant workflow builder. It executes node graphs in a cloud browser using durable background tasks. |
+| [**Elara**](https://github.com/HarshaVardhanRobba/elaravoiceai) | Real-time AI video calls with configurable agents, recordings, transcripts and asynchronous summaries. |
+| [**Websito**](https://github.com/HarshaVardhanRobba/WEBSITO) | Website generation using an AI model, sandboxed code execution and background jobs. |
+| [**Voice Agent**](https://github.com/HarshaVardhanRobba/Voice-Agent) | A real-time pharmacy voice assistant using Twilio and Deepgram. |
+| [**Resume Intelligence Agent**](https://github.com/HarshaVardhanRobba/Resume_Intelligent_agent) | A resume editing tool that adapts experience to job descriptions and reviewer perspectives. |
 
 [![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HarshaVardhanRobba?tab=repositories)
 
----
+# Tech stack
 
-# 💻 Tech Stack
-
-### Agentic AI & LLM Engineering
+### Agentic AI and LLM engineering
 
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -177,7 +158,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![RAG](https://img.shields.io/badge/RAG-334155?style=for-the-badge)
 ![LLM as Judge](https://img.shields.io/badge/LLM_as_Judge-475569?style=for-the-badge)
 
-### Machine Learning & Model Optimization
+### Machine learning and model optimization
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
@@ -189,7 +170,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![Fine Tuning](https://img.shields.io/badge/Fine_Tuning-475569?style=for-the-badge)
 ![Knowledge Distillation](https://img.shields.io/badge/Knowledge_Distillation-334155?style=for-the-badge)
 
-### Programming Languages
+### Programming languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -198,7 +179,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
 
-### Knowledge Systems & Data Engineering
+### Knowledge systems and data engineering
 
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=for-the-badge&logo=neo4j&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -209,7 +190,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge)
 
-### Backend & Application Engineering
+### Backend and application engineering
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
@@ -222,7 +203,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
 ![Deepgram](https://img.shields.io/badge/Deepgram-101010?style=for-the-badge)
 
-### Cloud, Infrastructure & DevOps
+### Cloud, infrastructure and DevOps
 
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge)
@@ -233,7 +214,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-### Observability & Reliability
+### Observability and reliability
 
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
@@ -241,9 +222,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 ![Circuit Breakers](https://img.shields.io/badge/Circuit_Breakers-334155?style=for-the-badge)
 ![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-475569?style=for-the-badge)
 
----
-
-## 🎓 Professional Certifications
+## Professional certifications
 
 <p align="center">
   <a href="https://www.credly.com/users/harsha-robba">
@@ -256,12 +235,10 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
 </p>
 
 <p align="center">
-  <a href="https://www.credly.com/users/harsha-robba">View Verified Credentials</a>
+  <a href="https://www.credly.com/users/harsha-robba">View verified credentials</a>
 </p>
 
----
-
-## 📊 GitHub Stats
+## GitHub stats
 
 <div align="center">
   <a href="https://gitpeak.vercel.app/?username=HarshaVardhanRobba">
@@ -273,21 +250,19 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
   </a>
 </div>
 
-### Most Used Languages
+### Most used languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshavardhanRobba&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshavardhanRobba&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Most used languages" />
 </p>
 
-### 🔝 Top Contributed Repositories
+### Top contributed repositories
 
 <p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=HarshavardhanRobba&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top Contributed Repositories" />
+  <img src="https://github-contributor-stats.vercel.app/api?username=HarshavardhanRobba&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repositories" />
 </p>
 
----
-
-## 🏆 GitScore Dashboard
+## GitScore dashboard
 
 <p align="center">
   <a href="https://gitscore.live/HarshaVardhanRobba">
@@ -311,13 +286,7 @@ Knowledge distillation using a Qwen3-8B teacher and Qwen3-1.7B student to optimi
   </a>
 </p>
 
-> Top 3% represents the previously recorded GitScore percentile. The live dashboard reflects current service data, subject to caching.
-
----
-
-<p align="center">
-  <strong>Building reliable AI systems, grounded answers and measurable quality.</strong>
-</p>
+The Top 3% badge records an earlier GitScore percentile. The live dashboard may show a different ranking because GitScore updates its data and caches results.
 
 <p align="center">
   <a href="https://portfolio-harshavardhanrobba.vercel.app/">Portfolio</a> ·
