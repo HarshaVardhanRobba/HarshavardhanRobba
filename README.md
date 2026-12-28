@@ -1,60 +1,138 @@
-# 💫 About Me:
-I build LLM features: RAG, agents, and real-time voice and I'm picky about reliability. I've integrated OpenAI-style APIs into products, shipped Docker services on Azure/GCP, added DeepEval to catch quality regressions, and fixed Postgres/API bottlenecks to keep latency steady. I'm comfortable hammering on async/streaming edge cases, digging through logs, and<br><br>writing clear repro steps when something breaks.
 
-
-  ## 📊 GitHub Stats
-
-  <div align="center">
-    <a href="https://gitpeak.vercel.app/?username=HarshaVardhanRobba">
-      <img
-        src="https://gitpeak.vercel.app/api/readme?username=HarshaVardhanRobba&v=20261020-2"
-        alt="GitHub Stats"
-      />
-    </a>
-  </div>  
-
-## certifications
-
-<a href="https://www.credly.com/users/harsha-robba">
-  <img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certification" width="180" />
-</a>
-
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/h.a.r.s.h.a__7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshavarthanrobba/) [![Portfolio](https://img.shields.io/badge/Portfolio-%230077B5.svg?logo=portfolio&logoColor=red)](https://portfolio-harshavardhanrobba.vercel.app/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:robbaharsha834@gmail.com) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Badge Name](https://img.shields.io/badge/tRPC-%232596BE.svg?style=for-the-badge&logo=tRPC&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![ApacheCassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=for-the-badge&logo=Sequelize&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Dribbble](https://img.shields.io/badge/Dribbble-EA4C89?style=for-the-badge&logo=dribbble&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![OpenAPI Specification](https://img.shields.io/badge/openapiinitiative-%23000000.svg?style=for-the-badge&logo=openapiinitiative&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-FFFFFF?&style=for-the-badge&logo=opentelemetry&logoColor=black) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=HarshavardhanRobba&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=HarshavardhanRobba&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
-
-## 🏆 GitScore Dashboard
+![Harshavardhan Robba — AI Systems Engineer](./assets/profile-header.svg)
 
 <p align="center">
-  <a href="https://gitscore.live/HarshaVardhanRobba">
-    <img src="https://img.shields.io/badge/GitHub_Ranking-TOP_3%25-gold?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
+  <a href="https://portfolio-harshavardhanrobba.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/harshavarthanrobba/">LinkedIn</a> ·
+  <a href="mailto:robbaharsha834@gmail.com">Email</a> ·
+  <a href="https://www.credly.com/users/harsha-robba">Credentials</a>
 </p>
+
+---
+
+## About Me
+
+I build AI systems that are designed to be **reliable, traceable and measurable** — not just impressive in a demo.
+
+My work spans multi-agent orchestration, graph and vector retrieval, resilient LLM infrastructure, model evaluation, fine-tuning and real-time AI applications.
+
+I bring a software engineering background to applied AI: typed interfaces, durable execution, failure recovery, automated testing, observability and cost-aware model calls.
+
+| Orchestration & Infrastructure | Retrieval & Evaluation |
+| :--- | :--- |
+| **Agentic Systems**<br>Planning, parallel research, typed agent handoffs, tool use and durable state.<br><br>`LangGraph` `MCP` `Redis` | **Knowledge & Retrieval**<br>Graph and vector search, source-grounded answers and deterministic citation checks.<br><br>`Neo4j` `pgvector` `RAG` |
+| **LLM Infrastructure**<br>Provider routing, circuit breakers, failover, cost attribution and observability.<br><br>`LiteLLM` `FastAPI` `Prometheus` | **Evaluation & Model Optimization**<br>Rubric-based judging, bias analysis, supervised fine-tuning and knowledge distillation.<br><br>`TRL` `vLLM` `LLM-as-Judge` |
+
+---
+
+## Flagship Project — Multi-Agent Research Assistant
+
+**From a question to a source-grounded research report, with a trace of the entire run.**
+
+A LangGraph workflow coordinates four core agent roles — Planner, Researchers, Supervisor and Writer. Researchers investigate sub-questions concurrently, verify quotations against fetched pages, and record findings before the Writer creates the cited report.
+
+Redis checkpoints preserve work, while code-enforced search, token, time and cost caps bound execution.
+
+[Source Code](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance) · [Architecture](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ARCHITECTURE.md) · [Measured Results](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/RESULTS.md) · [Testing](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/TESTING.md)
+
+| Median Report Latency | Speed vs. Sequential | Median Report Cost | Unknown Finding IDs |
+| :---: | :---: | :---: | :---: |
+| **67.8 s** | **2.5× faster** | **$0.012** | **0 remaining** |
+
+> Benchmarked on 8 parallel research runs against 5 sequential runs on November 30, 2026, before gateway integration. Citation validity is an automated check, not a measurement of overall answer quality. [Methodology and limitations](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/RESULTS.md).
+
+---
+
+## Connected AI Engineering Ecosystem
+
+[![Connected AI Systems Architecture](./assets/ai-systems-architecture.svg)](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ECOSYSTEM.md)
+
+The Research Assistant and Graph RAG use the gateway for model calls. Graph RAG provides an optional second evidence source, Writer Distillation consumes frozen finding registries, and LLM-as-Judge evaluates exported outputs.
+
+Connecting the distilled student as the live Writer is planned, not deployed.
+
+| Gateway & Evaluation | Retrieval & Distillation |
+| :--- | :--- |
+| **[Self-Healing LLM Gateway](https://github.com/HarshaVardhanRobba/Self-healing-LLM-gateway)**<br><br>OpenAI-compatible routing across model providers, circuit breakers, recovery probes, failover, idempotent deferred work and per-run cost attribution.<br><br>**Engineering evidence:** 100% availability during a controlled 3-minute provider outage in a 10-minute test at 0.4 req/s, versus 0% on the single-provider baseline.<br><br>`LiteLLM` `Redis` `Grafana` | **[Graph RAG](https://github.com/HarshaVardhanRobba/Graph-Rag)**<br><br>arXiv paper question answering over a shared ingestion pipeline, with entity-relation graphs, vector indexing, query routing and cited source chunks.<br><br>**Engineering evidence:** Five deferred extraction jobs recovered after a simulated provider outage; re-ingesting the same input added no duplicate nodes.<br><br>`Neo4j` `pgvector` `FastAPI` |
+| **[LLM-as-Judge](https://github.com/HarshaVardhanRobba/LLM-as-judge)**<br><br>Structured quality assessment, rubric-based scoring, judge calibration and bias experiments. Answers and reports are scored offline with explicit criteria.<br><br>**Engineering focus:** Evaluating the evaluator, rather than trusting a model score without validation.<br><br>`Pydantic` `PostgreSQL` `Evals` | **[Writer Distillation](https://github.com/HarshaVardhanRobba/Model-distillation)**<br><br>Qwen3-8B teacher and Qwen3-1.7B student; sequence-level SFT and on-policy knowledge distillation using TRL.<br><br>**Engineering evidence:** Renderable reports improved from 39% (19/49) to 98% (48/49) on the same held-out test set after on-policy distillation.<br><br>`TRL` `Hugging Face` `vLLM` |
+
+[Connected Systems Documentation](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ECOSYSTEM.md) · [Distillation Methodology & Results](https://github.com/HarshaVardhanRobba/Model-distillation/blob/main/docs/RESULTS.md)
+
+---
+
+## Engineering Evidence
+
+I evaluate systems against specific failure modes, not just happy-path demos.
+
+| Engineering Problem | Implementation & Evidence |
+| :--- | :--- |
+| **Provider downtime** | [LLM Gateway](https://github.com/HarshaVardhanRobba/Self-healing-LLM-gateway) — A forced-outage research run finished in 48 seconds, with 28 of 29 calls served by the backup provider. |
+| **Unreliable citations** | [Research Assistant](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/RESULTS.md) — Code removes unknown finding IDs; 8/8 parallel runs passed the defined automated checks. |
+| **Lost work and uncontrolled spend** | [Research Architecture](https://github.com/HarshaVardhanRobba/Multi-agent-research-assistance/blob/main/docs/ARCHITECTURE.md) — Atomic Redis checkpoints, worker recovery, hard budgets and a reserve for the Writer. |
+| **Duplicate knowledge on retries** | [Graph RAG](https://github.com/HarshaVardhanRobba/Graph-Rag) — Repeat-ingestion idempotency and queue-based recovery. |
+| **Unreliable model grading** | [LLM-as-Judge](https://github.com/HarshaVardhanRobba/LLM-as-judge) — Rubric-based structured outputs, calibration and bias analysis. |
+| **Small-model output quality** | [Model Distillation](https://github.com/HarshaVardhanRobba/Model-distillation/blob/main/docs/RESULTS.md) — Controlled held-out evaluation with format checks, judge scores and bootstrap intervals. |
+
+> These are documented project experiments, not production SLAs. The distilled Writer has not yet been integrated into the live Research Assistant. Reported judge scores should be interpreted with the documented label-quality limitations.
+
+---
+
+## Applied AI & Product Engineering
+
+| Project | What I Built |
+| :--- | :--- |
+| **[Webbase](https://github.com/HarshaVardhanRobba/Web-base)** | A multi-tenant visual workflow builder that executes node graphs against a real cloud browser using durable background tasks. |
+| **[Elara](https://github.com/HarshaVardhanRobba/elaravoiceai)** | Real-time AI video conversations with configurable agents, recordings, transcripts and asynchronous summaries. |
+| **[Websito](https://github.com/HarshaVardhanRobba/WEBSITO)** | AI-assisted website generation with sandboxed code execution and background orchestration. |
+| **[Voice Agent](https://github.com/HarshaVardhanRobba/Voice-Agent)** | Real-time conversational pharmacy support over Twilio and Deepgram. |
+| **[Resume Intelligence Agent](https://github.com/HarshaVardhanRobba/Resume_Intelligent_agent)** | An intelligent resume workflow that adapts experience to a job description and reviewer perspective. |
+
+[Explore all repositories →](https://github.com/HarshaVardhanRobba?tab=repositories)
+
+---
+
+## Technical Expertise
+
+| Domain | Core Technologies |
+| :--- | :--- |
+| **Agentic AI & Models** | LangGraph · LangChain · LiteLLM · MCP · OpenAI · Claude Code · Gemini |
+| **Machine Learning & LLMOps** | PyTorch · Hugging Face Transformers · TRL · PEFT · vLLM · scikit-learn · DeepEval · MLflow |
+| **Programming** | Python · TypeScript · JavaScript · Java · C# · SQL |
+| **Knowledge & Data** | Neo4j · PostgreSQL · pgvector · Redis · MongoDB · Azure Data Engineering |
+| **Backend & Applications** | FastAPI · Pydantic · Node.js · Next.js · React · tRPC · Streamlit · Inngest |
+| **Infrastructure & Reliability** | AWS · Azure · GCP · Docker · Kubernetes · Terraform · OpenTelemetry · Prometheus · Grafana · GitHub Actions |
+
+<p align="center"><img src="./assets/tech-stack.svg" alt="Technology Stack" width="90%" /></p>
+
+---
+
+## Professional Credentials
+
+<p align="center"><a href="https://www.credly.com/users/harsha-robba"><img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/image.png" alt="AWS Certified AI Practitioner" width="150" /></a></p>
+
+<p align="center"><strong>AWS Certified AI Practitioner</strong> · <a href="https://www.credly.com/users/harsha-robba">View Verified Credentials</a></p>
+
+---
+
+## GitHub Activity
+
+<p align="center"><a href="https://gitpeak.vercel.app/?username=HarshaVardhanRobba"><img src="https://gitpeak.vercel.app/api/readme?username=HarshaVardhanRobba&amp;v=20261020-2" alt="GitPeak Activity Dashboard" width="95%" /></a></p>
+
+---
+
+## GitScore Ranking
+
+<p align="center"><a href="https://gitscore.live/HarshaVardhanRobba"><img src="https://img.shields.io/badge/GitScore%20Ranking-TOP%203%25-C6A15B?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitScore Top 3%" /></a></p>
+
+<p align="center"><a href="https://gitscore.live/HarshaVardhanRobba"><picture><source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/HarshaVardhanRobba?style=card&amp;theme=dark" /><img src="https://gitscore.live/api/badge/HarshaVardhanRobba?style=card" alt="GitScore Live Dashboard" width="80%" /></picture></a></p>
+
+> Top 3% represents the previously recorded GitScore percentile. The live dashboard reflects current service data, subject to caching.
+
+---
 
 <p align="center">
-  <a href="https://gitscore.live/HarshaVardhanRobba">
-    <picture>
-      <source
-        media="(prefers-color-scheme: dark)"
-        srcset="https://gitscore.live/api/badge/HarshaVardhanRobba?style=card&theme=dark"
-      />
-      <img
-        src="https://gitscore.live/api/badge/HarshaVardhanRobba?style=card"
-        alt="Harsha's GitScore Dashboard"
-        width="80%"
-      />
-    </picture>
-  </a>
+  <a href="https://portfolio-harshavardhanrobba.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/harshavarthanrobba/">LinkedIn</a> ·
+  <a href="mailto:robbaharsha834@gmail.com">Email</a> ·
+  <a href="https://instagram.com/h.a.r.s.h.a__7">Instagram</a>
 </p>
-
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
