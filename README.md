@@ -35,12 +35,18 @@ I build LLM features: RAG, agents, and real-time voice and I'm picky about relia
 ## 🏆 GitScore Dashboard
 
 <p align="center">
-  <a href="https://www.gitscore.live/HarshaVardhanRobba">
-    <img
-      src="./assets/HarshaVardhanRobba-gitscore.png"
-      alt="Harsha's GitScore Dashboard"
-      width="100%"
-    />
+  <a href="https://gitscore.live/HarshaVardhanRobba">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://gitscore.live/api/badge/HarshaVardhanRobba?style=card&theme=dark"
+      />
+      <img
+        src="https://gitscore.live/api/badge/HarshaVardhanRobba?style=card"
+        alt="Harsha's GitScore Dashboard"
+        width="80%"
+      />
+    </picture>
   </a>
 </p>
 
